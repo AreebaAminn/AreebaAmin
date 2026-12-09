@@ -1,191 +1,143 @@
-<div align="center">
+<img align="right" src="./wizard-coder.gif" width="365" alt="Animated dark-academia coding scene" />
 
-<h1>✦ Areeba Amin ✦</h1><h3>AI &amp; Computer Vision Engineer</h3>
+# Areeba Amin
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=C9A86A&center=true&vCenter=true&width=720&lines=Building+intelligent+systems+with+purpose.;Computer+Vision+%7C+Deep+Learning+%7C+Applied+AI;Research-minded.+Reproducible.+Always+curious.)](https://git.io/typing-svg)
+### AI · Machine Learning · Computer Vision
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-171329?style=for-the-badge&logo=linkedin&logoColor=C9A86A)](https://www.linkedin.com/in/areeba-amin-bba535229/)
-[![Email](https://img.shields.io/badge/Email-171329?style=for-the-badge&logo=gmail&logoColor=C9A86A)](mailto:areebash13@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-171329?style=for-the-badge&logo=github&logoColor=C9A86A)](https://github.com/AreebaAminn)
+Computer Science graduate building research-minded AI systems—from industrial defect detection to assistive and edge-based vision.
+
+I care about **reproducible experiments**, honest evaluation, and understanding *why* a model works.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-171329?style=flat-square&logo=linkedin&logoColor=C9A86A)](https://www.linkedin.com/in/areeba-amin-bba535229/)
+[![Email](https://img.shields.io/badge/Email-171329?style=flat-square&logo=gmail&logoColor=C9A86A)](mailto:areebash13@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-171329?style=flat-square&logo=github&logoColor=C9A86A)](https://github.com/AreebaAminn)
 
 <br>
-<img src="./wizard-coder.gif" width="360" alt="Animated dark-academia coding scene" />
 
-<sub>✦ Somewhere between the Hogwarts library and a machine-learning lab. ✦</sub>
+> *Somewhere between the Hogwarts library and a machine-learning lab.*
 
-</div>
+<br clear="right" />
 
----
+<p align="center">✦ ─────────── THE RESEARCH DOSSIER ─────────── ✦</p>
 
-<h2 align="center">👩‍💻 About Me</h2>
+<h2>01 · Profile</h2>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center">Professional Profile</h3>
-<p>I'm a Computer Science graduate working at the intersection of <strong>artificial intelligence, deep learning, and computer vision</strong>.</p>
-<p>I build practical AI systems, design reproducible experiments, and work to understand <em>why</em> a model performs—not only what score it achieves.</p>
-<p>My projects span industrial inspection, assistive technology, and edge-based driver monitoring.</p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center">At a Glance</h3>
-<ul>
-<li>📍 Based in Pakistan</li>
-<li>🔭 Building <strong>SteelSight</strong></li>
-<li>🔬 Exploring applied AI research</li>
-<li>🎓 Preparing for graduate study</li>
-<li>🎯 Goal: Graduate research in AI/ML</li>
-</ul>
-</td>
-</tr>
-</table>
+> **I build computer-vision systems as experiments, not black boxes.**  
+> My work combines practical engineering with careful evaluation: controlled data splits, meaningful metrics, failure analysis, and documentation that another researcher can reproduce.
 
-```python
-class Areeba:
-    focus = ["Computer Vision", "Deep Learning", "Applied AI"]
-    current_project = "SteelSight"
-    future_goal = "Graduate research in AI/ML"
-
-    def approach(self):
-        return "Learn deeply. Build carefully. Document everything."
+```yaml
+name: Areeba Amin
+base: Pakistan
+focus: [Computer Vision, Deep Learning, Applied AI]
+current_work: SteelSight
+next_chapter: Graduate research in AI/ML
+principle: Learn deeply. Build carefully. Document everything.
 ```
 
-<p align="center"><strong>“The real magic is understanding why the model works—not merely getting a good metric.”</strong></p>
+**Currently** · developing SteelSight &nbsp;|&nbsp; **Exploring** · applied AI research &nbsp;|&nbsp; **Preparing for** · graduate study
 
 ---
 
-<h2 align="center">🚀 Featured Projects</h2>
+<h2>02 · Selected Work</h2>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center">⚙️ SteelSight</h3>
-<p align="center"><strong>Industrial steel defect detection</strong></p>
-<p>An experimental computer-vision system for detecting and localizing defects on steel surfaces through controlled research workflows.</p>
-<ul>
-<li>Faster R-CNN and YOLO comparisons</li>
-<li>Reproducible NEU-DET data splits</li>
-<li>COCO evaluation and class-level AP</li>
-<li>Localization and efficiency analysis</li>
-</ul>
-<p align="center"><code>Python</code> <code>PyTorch</code> <code>TorchVision</code></p>
-<p align="center"><a href="https://github.com/AreebaAminn/SteelSight"><strong>View repository →</strong></a></p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center">🤟 Sign Language Interpreter</h3>
-<p align="center"><strong>AI for accessible communication</strong></p>
-<p>A real-time American Sign Language recognition application using hand landmarks and temporal deep learning.</p>
-<ul>
-<li>Hand-Motion Transformer architecture</li>
-<li>MediaPipe landmark modelling</li>
-<li>FastAPI and Angular application</li>
-<li>Real-time webcam inference</li>
-</ul>
-<p align="center"><code>TensorFlow</code> <code>MediaPipe</code> <code>FastAPI</code></p>
-<p align="center"><a href="https://github.com/AreebaAminn/Real-Time-Sign-Language-Interpreter"><strong>View repository →</strong></a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center">🚗 Driver AlertEdge</h3>
-<p align="center"><strong>Drowsiness and distraction monitoring</strong></p>
-<p>An edge-focused vision pipeline that monitors fatigue and distraction through multiple visual signals.</p>
-<ul>
-<li>Eye-closure and yawning analysis</li>
-<li>Head-pose estimation</li>
-<li>Phone-use detection</li>
-<li>Real-time edge inference</li>
-</ul>
-<p align="center"><code>OpenCV</code> <code>MediaPipe</code> <code>YOLOv8</code> <code>ONNX</code></p>
-<p align="center"><a href="https://github.com/AreebaAminn/Driver-Drowsiness-Distraction-AlertEdge"><strong>View repository →</strong></a></p>
-</td>
-<td width="50%" valign="top">
-<h3 align="center">📁 Additional Work</h3>
-<p align="center"><strong>Selected academic and software projects</strong></p>
-<ul>
-<li><a href="https://github.com/AreebaAminn/Artificial-Intelligence">Artificial Intelligence</a> — chatbot and AI implementations</li>
-<li><a href="https://github.com/AreebaAminn/Population-Growth-Visualizer">Population Growth Visualizer</a> — data exploration</li>
-<li><a href="https://github.com/AreebaAminn/DSA-Project">DSA Project</a> — algorithms and data structures</li>
-<li><a href="https://github.com/AreebaAminn/Hospital-Management-System">Hospital Management System</a> — software application</li>
-</ul>
-<p align="center"><a href="https://github.com/AreebaAminn?tab=repositories"><strong>View all repositories →</strong></a></p>
-</td>
-</tr>
-</table>
+### 01 / SteelSight — Industrial Defect Detection
+
+> A controlled computer-vision study for detecting and localizing surface defects in steel.
+
+<code>Python</code> <code>PyTorch</code> <code>TorchVision</code> <code>YOLO</code> <code>Faster R-CNN</code>
+
+- Reproducible NEU-DET training, validation, and test splits
+- Faster R-CNN and YOLO architecture comparisons
+- COCO evaluation with class-level AP and localization analysis
+- Accuracy, latency, and efficiency trade-off studies
+
+**[Open the SteelSight repository →](https://github.com/AreebaAminn/SteelSight)**
+
+<p align="center">· · ───── ✦ ───── · ·</p>
+
+### 02 / Real-Time Sign Language Interpreter
+
+> An accessibility-focused application that recognizes American Sign Language through hand landmarks and temporal deep learning.
+
+<code>TensorFlow</code> <code>MediaPipe</code> <code>FastAPI</code> <code>Angular</code>
+
+- Hand-Motion Transformer architecture
+- Landmark-based temporal modelling
+- Real-time webcam inference
+- End-to-end API and web application
+
+**[Open the Sign Language Interpreter repository →](https://github.com/AreebaAminn/Real-Time-Sign-Language-Interpreter)**
+
+<p align="center">· · ───── ✦ ───── · ·</p>
+
+### 03 / Driver Drowsiness & Distraction AlertEdge
+
+> An edge-focused vision pipeline for monitoring driver fatigue and distraction through multiple visual signals.
+
+<code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>YOLOv8</code> <code>ONNX Runtime</code>
+
+- Eye-closure and yawning analysis
+- Head-pose estimation and phone-use detection
+- Multi-signal alert logic
+- Real-time edge inference
+
+**[Open the Driver AlertEdge repository →](https://github.com/AreebaAminn/Driver-Drowsiness-Distraction-AlertEdge)**
+
+<details>
+<summary><strong>✦ Open the archive — additional projects</strong></summary>
+<br>
+
+- **[Artificial Intelligence](https://github.com/AreebaAminn/Artificial-Intelligence)** — university chatbot and AI implementations
+- **[Population Growth Visualizer](https://github.com/AreebaAminn/Population-Growth-Visualizer)** — data exploration and visualization
+- **[DSA Project](https://github.com/AreebaAminn/DSA-Project)** — algorithms and data structures
+- **[Hospital Management System](https://github.com/AreebaAminn/Hospital-Management-System)** — management software application
+
+</details>
 
 ---
 
-<h2 align="center">🛠️ Technical Skills</h2>
+<h2>03 · Research Desk</h2>
 
-<table>
-<tr>
-<td width="33%" align="center" valign="top">
-<h3>Languages</h3>
-<img src="https://skillicons.dev/icons?i=python,ts,cpp&theme=dark" alt="Python, TypeScript, and C++" />
-</td>
-<td width="34%" align="center" valign="top">
-<h3>AI &amp; Vision</h3>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="PyTorch, TensorFlow, and OpenCV" />
-</td>
-<td width="33%" align="center" valign="top">
-<h3>Development</h3>
-<img src="https://skillicons.dev/icons?i=fastapi,angular,git&theme=dark" alt="FastAPI, Angular, and Git" />
-</td>
-</tr>
-</table>
+### Questions I am working on
 
-<p align="center"><strong>Also working with:</strong> MediaPipe · YOLO · ONNX Runtime · GitHub · VS Code</p>
-<p align="center"><em>I value reproducible workflows, transparent evaluation, and documentation that makes experiments easy to understand and repeat.</em></p>
+- How can small and difficult defects be localized more reliably?
+- When does a lightweight detector offer the best practical trade-off?
+- How should class imbalance and failure cases shape model conclusions?
+- What makes an AI experiment genuinely reproducible?
+
+### How I work
+
+<code>controlled experiments</code> · <code>untouched test sets</code> · <code>class-level metrics</code> · <code>failure analysis</code> · <code>clear documentation</code>
+
+> A better metric is useful. A result we can explain and reproduce is better.
 
 ---
 
-<h2 align="center">🔬 Current Research</h2>
+<h2>04 · Technical Spellbook</h2>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3 align="center">Current Focus</h3>
-<ul>
-<li>Object detection for industrial inspection</li>
-<li>Small-defect localization and class imbalance</li>
-<li>Model accuracy–efficiency trade-offs</li>
-<li>Reliable, reproducible evaluation</li>
-</ul>
-</td>
-<td width="50%" valign="top">
-<h3 align="center">Methodology</h3>
-<ul>
-<li>Controlled experiment design</li>
-<li>Class-level and aggregate metrics</li>
-<li>Failure-case analysis</li>
-<li>Careful testing before conclusions</li>
-</ul>
-</td>
-</tr>
-</table>
+<p align="center"><strong>Languages</strong><br><br><img src="https://skillicons.dev/icons?i=python,ts,cpp&theme=dark" alt="Python, TypeScript, and C++" /></p>
+
+<p align="center"><strong>AI &amp; Computer Vision</strong><br><br><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" alt="PyTorch, TensorFlow, and OpenCV" /></p>
+
+<p align="center"><strong>Applications &amp; Workflow</strong><br><br><img src="https://skillicons.dev/icons?i=fastapi,angular,git,github,vscode&theme=dark" alt="FastAPI, Angular, Git, GitHub, and Visual Studio Code" /></p>
+
+<p align="center"><code>MediaPipe</code> · <code>YOLO</code> · <code>ONNX Runtime</code> · <code>COCO Evaluation</code></p>
 
 ---
 
-<h2 align="center">📊 GitHub Activity</h2>
+<h2>05 · Activity</h2>
 
-<p align="center">
-<img src="https://streak-stats.demolab.com?user=AreebaAminn&theme=transparent&hide_border=true&ring=C9A86A&fire=C9A86A&currStreakLabel=C9A86A&sideLabels=E8DCC4&dates=8F8799" width="600" alt="Areeba's GitHub contribution streak" />
-</p>
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=AreebaAminn&label=Profile+visitors&color=6f5b95&style=flat-square" alt="Profile visitor counter" />
-</p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=AreebaAminn&theme=transparent&hide_border=true&ring=C9A86A&fire=C9A86A&currStreakLabel=C9A86A&sideLabels=E8DCC4&dates=8F8799" width="600" alt="Areeba's GitHub contribution streak" /></p>
+
+<p align="center"><img src="https://komarev.com/ghpvc/?username=AreebaAminn&label=Profile+visitors&color=6f5b95&style=flat-square" alt="Profile visitor counter" /></p>
 
 ---
 
-<h2 align="center">🤝 Let's Connect</h2>
+<h2>06 · Correspondence</h2>
 
-<p align="center">I'm open to conversations about AI/ML research, computer-vision projects, graduate opportunities, and thoughtful collaboration.</p>
-<p align="center">
-<a href="https://www.linkedin.com/in/areeba-amin-bba535229/"><img src="https://img.shields.io/badge/LinkedIn-171329?style=for-the-badge&logo=linkedin&logoColor=C9A86A" alt="LinkedIn" /></a>
-<a href="mailto:areebash13@gmail.com"><img src="https://img.shields.io/badge/Email-171329?style=for-the-badge&logo=gmail&logoColor=C9A86A" alt="Email" /></a>
-<a href="https://github.com/AreebaAminn"><img src="https://img.shields.io/badge/GitHub-171329?style=for-the-badge&logo=github&logoColor=C9A86A" alt="GitHub" /></a>
-</p>
+<p align="center">Open to conversations about AI/ML research, computer vision, graduate opportunities, and thoughtful collaboration.</p>
 
-<p align="center"><em>Thank you for visiting my profile.</em></p><p align="center">✦ ─────────── ✦ ─────────── ✦</p>
+<p align="center"><a href="https://www.linkedin.com/in/areeba-amin-bba535229/"><img src="https://img.shields.io/badge/LinkedIn-171329?style=for-the-badge&logo=linkedin&logoColor=C9A86A" alt="LinkedIn" /></a> <a href="mailto:areebash13@gmail.com"><img src="https://img.shields.io/badge/Email-171329?style=for-the-badge&logo=gmail&logoColor=C9A86A" alt="Email" /></a> <a href="https://github.com/AreebaAminn"><img src="https://img.shields.io/badge/GitHub-171329?style=for-the-badge&logo=github&logoColor=C9A86A" alt="GitHub" /></a></p>
 
-<p align="center"><strong>✦ Mischief managed. ✦</strong></p>
+<p align="center">✦ ───────────────────────────────── ✦</p>
+<p align="center"><strong>Mischief managed.</strong></p>
