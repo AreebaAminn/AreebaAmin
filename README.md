@@ -128,12 +128,8 @@ class Areeba:
 
 ---
 
-## 🕯️ GitHub Archives
+## 🕯️ Contribution Chronicle
 
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AreebaAminn&show_icons=true&theme=transparent&hide_border=true&title_color=D5B67B&text_color=E7DDCF&icon_color=BE8D59" alt="Areeba's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AreebaAminn&layout=compact&theme=transparent&hide_border=true&title_color=D5B67B&text_color=E7DDCF" alt="Areeba's most used languages" />
-</p>
 <p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=AreebaAminn&theme=dark&hide_border=true&ring=D5B67B&fire=BE8D59&currStreakLabel=D5B67B" alt="GitHub contribution streak" /></p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=AreebaAminn&label=Visitors%20to%20the%20Castle&color=574031&style=flat-square" alt="Profile visits" /></p>
 
